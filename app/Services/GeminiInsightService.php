@@ -30,6 +30,9 @@ Rules:
 - Each list has at most 3 items, most important first. Each interpretation is one sentence of at most 15 words.
 - Cover violations, tickets, payments and enforcer activity across the lists, but only where the data is meaningful.
 - Never repeat a figure or point in more than one list. Skip generic advice.
+- If tickets_issued differs between current and previous, the executive_summary states it once, with both numbers and the percent from "changes", for example "Tickets fell 46.4% (28 to 15)". Say fell or rose. Do not call it good or bad.
+- Put each issue in exactly one list. An action may refer to an issue listed under attention without repeating its figures.
+- Mention open_tickets_now in at most one finding or attention item, and give its action under recommended_actions.
 - Use short words and sentences.
 - "unavailable" lists limits of the data. Never turn them into findings or actions. Never tell anyone to check logs, and never mention table or field names.
 - If current tickets_issued is 0: executive_summary is one sentence saying no tickets were recorded in that date range. Do not describe it as a drop, a trend or a decline. Leave positive_trends empty. Give at most one finding or action, about open_tickets_now, and only if it is above 0.
